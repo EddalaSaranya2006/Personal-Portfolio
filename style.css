@@ -1,0 +1,276 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: 'Times New Roman', serif;
+
+    background: #F8FAFC;
+
+    color: #333;
+
+    line-height: 1.6;
+
+}
+
+header {
+
+    background: #2563EB;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 30px;
+
+}
+
+header h1 {
+
+    font-size: 40px;
+
+}
+
+header p {
+
+    font-size: 18px;
+
+    margin-top: 10px;
+
+}
+
+nav {
+
+    background: #DBEAFE;
+
+    padding: 15px;
+
+    text-align: center;
+
+}
+
+nav a {
+
+    text-decoration: none;
+
+    color: #1E3A8A;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    margin: 15px;
+
+}
+
+nav a:hover {
+
+    color: #2563EB;
+
+    text-decoration: underline;
+
+}
+
+.container {
+
+    width: 85%;
+
+    margin: auto;
+
+    padding: 25px;
+
+}
+
+section {
+
+    background: white;
+
+    margin-bottom: 25px;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.1);
+
+}
+
+h2 {
+
+    color: #2563EB;
+
+    margin-bottom: 15px;
+
+}
+
+h3 {
+
+    color: #1E3A8A;
+
+    margin-bottom: 10px;
+
+}
+
+.profile {
+
+    width: 180px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    margin: auto;
+
+    border: 4px solid #161718;
+
+}
+
+table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: 20px;
+
+}
+
+table,
+th,
+td {
+
+    border: 1px solid #999;
+
+}
+
+th {
+
+    background: #DBEAFE;
+
+}
+
+th,
+td {
+
+    padding: 12px;
+
+    text-align: center;
+
+}
+
+ul {
+
+    margin-left: 25px;
+
+}
+
+li {
+
+    margin-bottom: 10px;
+
+}
+
+.card {
+
+    background: #F1F5F9;
+
+    padding: 20px;
+
+    margin-bottom: 20px;
+
+    border-left: 6px solid #2563EB;
+
+    border-radius: 8px;
+
+}
+
+form {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+label {
+
+    margin-top: 10px;
+
+    font-weight: bold;
+
+}
+
+input[type=text],
+input[type=email],
+textarea {
+
+    padding: 10px;
+
+    margin-top: 5px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    font-size: 16px;
+
+}
+
+input[type=submit],
+input[type=reset] {
+
+    margin-top: 15px;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    background: #2563EB;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+}
+
+input[type=reset] {
+
+    background: #64748B;
+
+}
+
+input[type=submit]:hover {
+
+    background: #1D4ED8;
+
+}
+
+input[type=reset]:hover {
+
+    background: #475569;
+
+}
+
+footer {
+
+    background: #2563EB;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 18px;
+
+    bottom:0;
+
+    width: 100%;
+}
